@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traveling Life | Sri Lanka</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <style>
+        /* Banner Image Styles */
+        .banner-img {
+            height: 300px !important;
+            object-fit: cover;
+        }
+        
+        @media (min-width: 576px) {
+            .banner-img {
+                height: 400px !important;
+            }
+        }
+        
+        @media (min-width: 768px) {
+            .banner-img {
+                height: 500px !important;
+            }
+        }
+        
+        @media (min-width: 992px) {
+            .banner-img {
+                height: 600px !important;
+            }
+        }
+        
+        /* Card Image Consistency */
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover .card-img-top {
+            transform: scale(1.05);
+        }
+        
+        .card {
+            transition: box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .card:hover {
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        
+        /* Modal Image */
+        .modal-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        
+        /* Navigation improvements */
+        .navbar-toggler:focus {
+            box-shadow: none;
+        }
+        
+        /* Footer text adjustments */
+        @media (max-width: 576px) {
+            .footer-text {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg bg-primary sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-light" href="index.html">Traveling Life</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold text-light" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold text-light" href="index.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold text-light" href="index.html">Info</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold text-light" href="index.html">Contacts</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold text-light" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Traveling Location</a></li>
+                            <li><a class="dropdown-item" href="lanka-culture.html">Sri Lankan Culture</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="booking-service.html">Booking Services</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search locations..." aria-label="Search" id="searchInput"/>
+                    <button class="btn btn-outline-light" type="submit" onclick="searchLocations(event)">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Title -->
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-12 text-center">
+                <h2 class="mb-4">Discover Amazing Destinations in Sri Lanka</h2>
+                <p class="lead mb-4">Explore the most beautiful and culturally rich locations across the island</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Travel Locations Cards -->
+    <div class="container mt-3 mb-5">
+        <div id="cardsContainer" class="row g-4">
+            <!-- Cards will be dynamically inserted here -->
+        </div>
+        
+        <!-- No results message -->
+        <div id="noResults" class="text-center mt-5" style="display: none;">
+            <h4>No destinations found</h4>
+            <p>Try adjusting your search terms or browse all locations.</p>
+            <button class="btn btn-primary" onclick="showAllLocations()">Show All Locations</button>
+        </div>
+    </div>
+
+    <!-- Modal for location details -->
+    <div class="modal fade" id="locationModal" tabindex="-1" aria-labelledby="locationModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="locationModalLabel"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img id="modalImage" src="" alt="" class="modal-img mb-3">
+                    <p id="modalDescription"></p>
+                    <p><strong>Location:</strong> <span id="modalLocation"></span></p>
+                    <p><strong>Category:</strong> <span id="modalCategory"></span></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+<!-- Footer -->
+<footer class="bg-primary" id="contact">
+    <div class="container p-4">
+        <!-- Contact Form Section -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h4 class="mb-4 text-center footer-text" style="letter-spacing: 2px; color: #fff;">Get In Touch</h4>
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-8 col-lg-6">
+                        <form class="contact-form">
+                            <div class="row">
+                                <div class="col-12 col-md-6 mb-3">
+                                    <input type="text" class="form-control" placeholder="Your Name" required 
+                                           style="border-radius: 5px; border: none; padding: 12px;">
+                                </div>
+                                <div class="col-12 col-md-6 mb-3">
+                                    <input type="email" class="form-control" placeholder="Your Email" required 
+                                           style="border-radius: 5px; border: none; padding: 12px;">
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Subject" required 
+                                       style="border-radius: 5px; border: none; padding: 12px;">
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" rows="4" placeholder="Your Message" required 
+                                          style="border-radius: 5px; border: none; padding: 12px; resize: vertical;"></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-warning px-4 py-2 footer-text" 
+                                        style="background-color: #ffcc00; border: none; border-radius: 5px; color: #333; font-weight: 500;">
+                                    Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Existing Footer Content -->
+        <div class="row">
+            <div class="col-12 col-md-6 col-lg-6 mb-4">
+                <h5 class="mb-3 footer-text" style="letter-spacing: 2px; color: #fff;">Discover Sri Lanka</h5>
+                <p class="footer-text" style="color: #fff;">
+                    Explore the beauty of Sri Lanka, from pristine beaches to ancient temples. Whether you're looking for adventure or relaxation, Sri Lanka offers something for every traveler. Join us on a journey through the island's rich culture, diverse landscapes, and warm hospitality.
+                </p>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3 mb-4">
+                <h5 class="mb-3 footer-text" style="letter-spacing: 2px; color: #fff;">Helpful Links</h5>
+                <ul class="list-unstyled mb-0">
+                    <li class="mb-1">
+                        <a href="#!" class="footer-text" style="color: #ffcc00; text-decoration: none;">FAQ</a>
+                    </li>
+                    <li class="mb-1">
+                        <a href="#!" class="footer-text" style="color: #ffcc00; text-decoration: none;">Destinations</a>
+                    </li>
+                    <li class="mb-1">
+                        <a href="#!" class="footer-text" style="color: #ffcc00; text-decoration: none;">Travel Packages</a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="footer-text" style="color: #ffcc00; text-decoration: none;">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-12 col-lg-3 mb-4">
+                <h5 class="mb-3 footer-text" style="letter-spacing: 2px; color: #fff;">Contact Information</h5>
+                <ul class="list-unstyled mb-0">
+                    <li class="mb-2">
+                        <strong class="footer-text" style="color: #fff;">Email:</strong><br>
+                        <a href="mailto:info@madviTravel.com" class="footer-text" style="color: #ffcc00; text-decoration: none;">info@madviTravel.com</a>
+                    </li>
+                    <li class="mb-2">
+                        <strong class="footer-text" style="color: #fff;">Phone:</strong><br>
+                        <a href="tel:+94112345678" class="footer-text" style="color: #ffcc00; text-decoration: none;">+94 11 234 5678</a>
+                    </li>
+                    <li class="footer-text" style="color: #fff;">
+                        <strong>Address:</strong><br>
+                        123, Beach Road, Colombo, Sri Lanka
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="text-center p-3 footer-text" style="background-color: rgba(0, 0, 0, 0.2); color: #fff;">
+        © 2025 Copyright:
+        <a class="text-light" href="https://www.srilanka.travel" style="text-decoration: none;">Sri Lanka Tourism</a>
+    </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <script>
+        // Locations data
+        const locations = [
+            {
+                id: 1,
+                title: 'Temple of the Sacred Tooth Relic',
+                image: './img/TempleofToothRelic_DaladaMaligawa_Kandy_1200px_22_11_27.jpg',
+                description: 'Located in Kandy, this temple houses the relic of the tooth of the Buddha and is one of the most sacred places of worship in the Buddhist world.',
+                category: 'Cultural',
+                location: 'Kandy'
+            },
+            {
+                id: 2,
+                title: 'Ella',
+                image: './img/Ravana-Waterfall.jpg',
+                description: 'Tucked into Badulla District, Ella is a charming laidback town drawing travelers to Sri Lanka\'s highlands with tea plantations, mountain jungles, and a cool climate.',
+                category: 'Nature',
+                location: 'Badulla'
+            },
+            {
+                id: 3,
+                title: 'Sigiriya Rock Fortress',
+                image: './img/05.jpg',
+                description: 'Sigiriya, often referred to as the "Lion Rock," is an ancient rock fortress and UNESCO World Heritage Site located in the central Matale District of Sri Lanka.',
+                category: 'Historical',
+                location: 'Matale'
+            },
+            {
+                id: 4,
+                title: 'Hikkaduwa Beach',
+                image: './img/06.webp',
+                description: 'Golden sands, crystal-clear waters, and epic sunsets! Perfect for surfing, snorkeling, or just relaxing. The beach vibes and nightlife are amazing!',
+                category: 'Beach',
+                location: 'Galle'
+            },
+            {
+                id: 5,
+                title: 'Unawatuna',
+                image: './img/07.webp',
+                description: 'Unawatuna is a town in southern Sri Lanka. It\'s known for its coral reef and its palm-lined beaches, like Unawatuna Beach. Nestled in nearby jungle, the Japanese Peace Pagoda has a stupa with ocean views.',
+                category: 'Beach',
+                location: 'Galle'
+            },
+            {
+                id: 6,
+                title: 'Yala National Park',
+                image: './img/04.jpeg',
+                description: 'Yala National Park is a huge area of forest, grassland and lagoons bordering the Indian Ocean, in southeast Sri Lanka. Home to leopards, elephants, and diverse wildlife.',
+                category: 'Wildlife',
+                location: 'Hambantota'
+            },
+            {
+                id: 7,
+                title: 'Galle Fort',
+                image: './img/03.jpeg',
+                description: 'A UNESCO World Heritage Site, Galle Fort is a fortified city founded by Portuguese colonists in the 16th century. The fort showcases the interaction between European architectural styles and South Asian traditions.',
+                category: 'Historical',
+                location: 'Galle'
+            },
+            {
+                id: 8,
+                title: 'Adam\'s Peak',
+                image: './img/01.jpg',
+                description: 'Sri Pada, also known as Adam\'s Peak, is a 2,243m tall conical mountain located in central Sri Lanka. It is well known for the Sri Pada, a rock formation at the summit.',
+                category: 'Nature',
+                location: 'Ratnapura'
+            },
+            {
+                id: 9,
+                title: 'Nuwara Eliya',
+                image: './img/02.webp',
+                description: 'Known as "Little England," Nuwara Eliya is a hill station in the heart of Sri Lanka\'s tea country. The city is known for its temperate, cool climate and colonial architecture.',
+                category: 'Nature',
+                location: 'Nuwara Eliya'
+            }
+        ];
+
+        // Function to create a card
+        function createCard(location) {
+            return `
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm" onclick="showLocationDetails(${location.id})">
+                        <img src="${location.image}" class="card-img-top" alt="${location.title}">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">${location.title}</h5>
+                            <p class="card-text flex-grow-1">${location.description}</p>
+                            <div class="mt-auto">
+                                <small class="text-muted">${location.location} • ${location.category}</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Function to show location details in modal
+        function showLocationDetails(id) {
+            const location = locations.find(loc => loc.id === id);
+            if (location) {
+                document.getElementById('locationModalLabel').textContent = location.title;
+                document.getElementById('modalImage').src = location.image;
+                document.getElementById('modalImage').alt = location.title;
+                document.getElementById('modalDescription').textContent = location.description;
+                document.getElementById('modalLocation').textContent = location.location;
+                document.getElementById('modalCategory').textContent = location.category;
+                
+                // Show the modal
+                const modal = new bootstrap.Modal(document.getElementById('locationModal'));
+                modal.show();
+            }
+        }
+
+        // Function to render cards
+        function renderCards(locationsToShow = locations) {
+            const container = document.getElementById('cardsContainer');
+            const noResults = document.getElementById('noResults');
+
+            if (locationsToShow.length === 0) {
+                container.innerHTML = '';
+                noResults.style.display = 'block';
+                return;
+            }
+
+            let cardsHTML = '';
+            locationsToShow.forEach(location => {
+                cardsHTML += createCard(location);
+            });
+
+            container.innerHTML = cardsHTML;
+            noResults.style.display = 'none';
+        }
+
+        // Search function
+        function searchLocations(event) {
+            event.preventDefault();
+            const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+            
+            if (searchTerm === '') {
+                renderCards(locations);
+            } else {
+                const filtered = locations.filter(location => 
+                    location.title.toLowerCase().includes(searchTerm) ||
+                    location.description.toLowerCase().includes(searchTerm) ||
+                    location.location.toLowerCase().includes(searchTerm) ||
+                    location.category.toLowerCase().includes(searchTerm)
+                );
+                renderCards(filtered);
+            }
+        }
+
+        // Show all locations
+        function showAllLocations() {
+            document.getElementById('searchInput').value = '';
+            renderCards(locations);
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            renderCards();
+            
+            // Add enter key support for search
+            document.getElementById('searchInput').addEventListener('keypress', function(event) {
+                if (event.key === 'Enter') {
+                    searchLocations(event);
+                }
+            });
+        });
+    </script>
+</body>
+</html>

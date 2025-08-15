@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traveling Life | Sri Lanka</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <style>
+        /* Banner Image Styles */
+        .banner-img {
+            height: 300px !important;
+            object-fit: cover;
+        }
+        
+        @media (min-width: 576px) {
+            .banner-img {
+                height: 400px !important;
+            }
+        }
+        
+        @media (min-width: 768px) {
+            .banner-img {
+                height: 500px !important;
+            }
+        }
+        
+        @media (min-width: 992px) {
+            .banner-img {
+                height: 600px !important;
+            }
+        }
+        
+        /* Carousel Caption Improvements */
+        .carousel-caption h5,
+        .carousel-caption p {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+            background: rgba(0,0,0,0.3);
+            padding: 10px;
+            border-radius: 5px;
+        }
+        
+        @media (max-width: 576px) {
+            .carousel-caption h5 {
+                font-size: 1rem;
+            }
+            .carousel-caption p {
+                font-size: 0.8rem;
+            }
+        }
+        
+        /* Card Image Consistency */
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        /* Detail Cards Image */
+        .detail-card-img {
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        @media (max-width: 768px) {
+            .detail-card-img {
+                height: 200px;
+            }
+        }
+        
+        /* Navigation improvements */
+        .navbar-toggler:focus {
+            box-shadow: none;
+        }
+        
+        /* About section improvements */
+        .about-img {
+            border-radius: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            .about-img {
+                margin-bottom: 2rem;
+            }
+        }
+        
+        /* Footer text adjustments */
+        @media (max-width: 576px) {
+            .footer-text {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg bg-primary sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-light" href="#">Traveling Life</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold text-light" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold text-light" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold text-light" href="#info">Info</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold text-light" href="#contact">Contacts</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold text-light" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="card-location.html">Traveling Location</a></li>
+                            <li><a class="dropdown-item" href="lanka-culture.html">Sri Lankan Culture</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="booking-service.html">Booking Services</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                    <button class="btn btn-outline-light" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner Carousel -->
+    <div id="carouselExampleDark" class="carousel carousel-dark slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="10000">
+                <img src="./img/pexels-chanaka-madushan-sugathadasa-271311-999066.jpg" class="d-block w-100 banner-img" alt="Sigiriya Rock Fortress">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="fw-bold text-light">Sigiriya Rock Fortress</h5>
+                    <p class="fw-bold text-light">Sri Lanka's rock fortress with lion paws and frescoes.</p>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="5000">
+                <img src="./img/TempleofToothRelic_DaladaMaligawa_Kandy_1200px_22_11_27.jpg" class="d-block w-100 banner-img" alt="Temple of Sacred Tooth Relic">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="fw-bold text-light">Temple of the Sacred Tooth Relic</h5>
+                    <p class="fw-bold text-light">Hill capital of Sri Lanka with lakes and temples.</p>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="5000">
+                <img src="./img/Ravana-Waterfall.jpg" class="d-block w-100 banner-img" alt="Ravana Falls">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="fw-bold text-light">Ravana Falls</h5>
+                    <p class="fw-bold text-light">Tea Plantations and Mountain Views in Sri Lanka.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- About Us Section -->
+    <div class="container mt-5" id="about">
+        <div class="row">
+            <div class="col-12 text-center">
+                <h1 class="fs-1 fw-bold mb-5">About Us</h1>
+            </div>
+        </div>
+    </div>
+
+    <section class="py-3 py-md-5">
+        <div class="container">
+            <div class="row gy-4 align-items-lg-center">
+                <div class="col-12 col-lg-6 col-xl-5">
+                    <img class="img-fluid about-img" loading="lazy" src="./img/Ella.jpg" alt="About Traveling Life">
+                </div>
+                <div class="col-12 col-lg-6 col-xl-7">
+                    <div class="row justify-content-xl-center">
+                        <div class="col-12 col-xl-11">
+                            <h2 class="mb-3">Who Are We?</h2>
+                            <p class="lead fs-4 text-secondary mb-3">We bring the world's most amazing destinations to your fingertips. Our mission is to offer unforgettable travel experiences for all kinds of travelers.</p>
+                            <p class="mb-5">Traveling Life is dedicated to helping you explore new horizons, whether it's through cultural experiences, scenic getaways, or thrilling adventures. We create tailored travel plans that suit your interests, ensuring you get the most out of your journey.</p>
+                            <div class="row gy-4 gy-md-0">
+                                <div class="col-12 col-md-6">
+                                    <div class="d-flex">
+                                        <div class="me-4 text-primary">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-gear-fill" viewBox="0 0 16 16">
+                                                <path d="M9.405 1.05c-.413-1.4-2.397-1.4-2.81 0l-.1.34a1.464 1.464 0 0 1-2.105.872l-.31-.17c-1.283-.698-2.686.705-1.987 1.987l.169.311c.446.82.023 1.841-.872 2.105l-.34.1c-1.4.413-1.4 2.397 0 2.81l.34.1a1.464 1.464 0 0 1 .872 2.105l-.17.31c-.698 1.283.705 2.686 1.987 1.987l.311-.169a1.464 1.464 0 0 1 2.105.872l.1.34c.413 1.4 2.397 1.4 2.81 0l.1-.34a1.464 1.464 0 0 1 2.105-.872l.31.17c1.283.698 2.686-.705 1.987-1.987l-.169-.311a1.464 1.464 0 0 1 .872-2.105l.34-.1c1.4-.413 1.4-2.397 0-2.81l-.34-.1a1.464 1.464 0 0 1-.872-2.105l.17-.31c.698-1.283-.705-2.686-1.987-1.987l-.311.169a1.464 1.464 0 0 1-2.105-.872l-.1-.34zM8 10.93a2.929 2.929 0 1 1 0-5.86 2.929 2.929 0 0 1 0 5.858z"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h4 class="mb-3">Exotic Destinations</h4>
+                                            <p class="text-secondary mb-0">From tropical islands to mountain retreats, we provide access to breathtaking destinations for your next adventure.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <div class="d-flex">
+                                        <div class="me-4 text-primary">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-fire" viewBox="0 0 16 16">
+                                                <path d="M8 16c3.314 0 6-2 6-5.5 0-1.5-.5-4-2.5-6 .25 1.5-1.25 2-1.25 2C11 4 9 .5 6 0c.357 2 .5 4-2 6-1.25 1-2 2.729-2 4.5C2 14 4.686 16 8 16Zm0-1c-1.657 0-3-1-3-2.75 0-.75.25-2 1.25-3C6.125 10 7 10.5 7 10.5c-.375-1.25.5-3.25 2-3.5-.179 1-.25 2 1 3 .625.5 1 1.364 1 2.25C11 14 9.657 15 8 15Z"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h4 class="mb-3">Adventure Tours</h4>
+                                            <p class="text-secondary mb-0">From safaris to mountain treks, we offer thrilling adventure tours that will challenge and excite you.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Traveling Info Section -->
+    <div class="container mt-5" id="info">
+        <div class="row">
+            <div class="col-12 text-center">
+                <h1 class="fs-1 fw-bold mb-5">Traveling Info</h1>
+            </div>
+        </div>
+    </div>
+
+    <!-- Travel Locations Cards -->
+    <div class="container mt-5 mb-5">
+        <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="./img/TempleofToothRelic_DaladaMaligawa_Kandy_1200px_22_11_27.jpg" class="card-img-top" alt="Temple of the Sacred Tooth Relic">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Temple of the Sacred Tooth Relic</h5>
+                        <p class="card-text flex-grow-1">It is one of the most beautiful train rides in the world. Because of its popularity, it is suggested to book it much in advance. There are 2 trains from Ella to Kandy daily at 6:40 AM and 9:24 AM.</p>
+                        <a href="card-location.html" class="btn btn-primary mt-auto">See More...</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="./img/Ella.jpg" class="card-img-top" alt="Ella">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Ella</h5>
+                        <p class="card-text flex-grow-1">Tucked into Badulla District, Ella is a charming laidback town drawing travelers to Sri Lanka's highlands with tea plantations, mountain jungles, and a cool climate.</p>
+                        <a href="card-location.html" class="btn btn-primary mt-auto">See More...</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="./img/pexels-chanaka-madushan-sugathadasa-271311-999066.jpg" class="card-img-top" alt="Sigiriya Rock Fortress">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Sigiriya Rock Fortress</h5>
+                        <p class="card-text flex-grow-1">Sigiriya, often referred to as the "Lion Rock," is an ancient rock fortress and UNESCO World Heritage Site located in the central Matale District of Sri Lanka.</p>
+                        <a href="card-location.html" class="btn btn-primary mt-auto">See More...</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="./img/hikaduwa.jpg" class="card-img-top" alt="Hikkaduwa Beach">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Hikkaduwa Beach</h5>
+                        <p class="card-text flex-grow-1">Golden sands, crystal-clear waters, and epic sunsets! Perfect for surfing, snorkeling, or just relaxing. The beach vibes and nightlife are amazing!</p>
+                        <a href="card-location.html" class="btn btn-primary mt-auto">See More...</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="./img/licensed-image.jpeg" class="card-img-top" alt="Unawatuna">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Unawatuna</h5>
+                        <p class="card-text flex-grow-1">Unawatuna is a town in southern Sri Lanka. It's known for its coral reef and its palm-lined beaches, like Unawatuna Beach. Nestled in nearby jungle, the Japanese Peace Pagoda has a stupa with ocean views.</p>
+                        <a href="card-location.html" class="btn btn-primary mt-auto">See More...</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="./img/yala.webp" class="card-img-top" alt="Yala National Park">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Yala National Park</h5>
+                        <p class="card-text flex-grow-1">Yala National Park is a huge area of forest, grassland and lagoons bordering the Indian Ocean, in southeast Sri Lanka.</p>
+                        <a href="card-location.html" class="btn btn-primary mt-auto">See More...</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Details Section -->
+    <div class="container">
+        <div class="row mt-5 mb-5">
+            <div class="col-12">
+                <div class="card mb-4 shadow-sm">
+                    <div class="row g-0">
+                        <div class="col-md-4">
+                            <img src="./img/pexels-clive-kim-2523249-7235413.jpg" class="img-fluid detail-card-img rounded-start w-100" alt="Udawalawe National Park">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="card-body h-100 d-flex flex-column justify-content-center">
+                                <h5 class="card-title">Udawalawe National Park</h5>
+                                <p class="card-text">Udawalawe National Park is a national park on the boundary of Sabaragamuwa and Uva Provinces in Sri Lanka. The park was created to provide a sanctuary for wild animals displaced by the construction of the Udawalawe Reservoir on the Walawe River, as well as to protect the catchment of the reservoir.</p>
+                                <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-2 mb-5">
+            <div class="col-12">
+                <div class="card mb-4 shadow-sm">
+                    <div class="row g-0">
+                        <div class="col-md-4">
+                            <img src="./img/bundala.webp" class="img-fluid detail-card-img rounded-start w-100" alt="Bundala National Park">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="card-body h-100 d-flex flex-column justify-content-center">
+                                <h5 class="card-title">Bundala National Park</h5>
+                                <p class="card-text">Bundala National Park is an internationally important wintering ground for migratory water birds in Sri Lanka. Bundala harbors 197 species of birds, the highlight being the greater flamingo, which migrate in large flocks.</p>
+                                <p class="card-text"><small class="text-body-secondary">Last updated 5 mins ago</small></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <!-- Footer -->
+<footer class="bg-primary" id="contact">
+    <div class="container p-4">
+        <!-- Contact Form Section -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h4 class="mb-4 text-center footer-text" style="letter-spacing: 2px; color: #fff;">Get In Touch</h4>
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-8 col-lg-6">
+                        <form class="contact-form">
+                            <div class="row">
+                                <div class="col-12 col-md-6 mb-3">
+                                    <input type="text" class="form-control" placeholder="Your Name" required 
+                                           style="border-radius: 5px; border: none; padding: 12px;">
+                                </div>
+                                <div class="col-12 col-md-6 mb-3">
+                                    <input type="email" class="form-control" placeholder="Your Email" required 
+                                           style="border-radius: 5px; border: none; padding: 12px;">
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Subject" required 
+                                       style="border-radius: 5px; border: none; padding: 12px;">
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" rows="4" placeholder="Your Message" required 
+                                          style="border-radius: 5px; border: none; padding: 12px; resize: vertical;"></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-warning px-4 py-2 footer-text" 
+                                        style="background-color: #ffcc00; border: none; border-radius: 5px; color: #333; font-weight: 500;">
+                                    Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Existing Footer Content -->
+        <div class="row">
+            <div class="col-12 col-md-6 col-lg-6 mb-4">
+                <h5 class="mb-3 footer-text" style="letter-spacing: 2px; color: #fff;">Discover Sri Lanka</h5>
+                <p class="footer-text" style="color: #fff;">
+                    Explore the beauty of Sri Lanka, from pristine beaches to ancient temples. Whether you're looking for adventure or relaxation, Sri Lanka offers something for every traveler. Join us on a journey through the island's rich culture, diverse landscapes, and warm hospitality.
+                </p>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3 mb-4">
+                <h5 class="mb-3 footer-text" style="letter-spacing: 2px; color: #fff;">Helpful Links</h5>
+                <ul class="list-unstyled mb-0">
+                    <li class="mb-1">
+                        <a href="#!" class="footer-text" style="color: #ffcc00; text-decoration: none;">FAQ</a>
+                    </li>
+                    <li class="mb-1">
+                        <a href="#!" class="footer-text" style="color: #ffcc00; text-decoration: none;">Destinations</a>
+                    </li>
+                    <li class="mb-1">
+                        <a href="#!" class="footer-text" style="color: #ffcc00; text-decoration: none;">Travel Packages</a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="footer-text" style="color: #ffcc00; text-decoration: none;">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-12 col-lg-3 mb-4">
+                <h5 class="mb-3 footer-text" style="letter-spacing: 2px; color: #fff;">Contact Information</h5>
+                <ul class="list-unstyled mb-0">
+                    <li class="mb-2">
+                        <strong class="footer-text" style="color: #fff;">Email:</strong><br>
+                        <a href="mailto:info@madviTravel.com" class="footer-text" style="color: #ffcc00; text-decoration: none;">info@madviTravel.com</a>
+                    </li>
+                    <li class="mb-2">
+                        <strong class="footer-text" style="color: #fff;">Phone:</strong><br>
+                        <a href="tel:+94112345678" class="footer-text" style="color: #ffcc00; text-decoration: none;">+94 11 234 5678</a>
+                    </li>
+                    <li class="footer-text" style="color: #fff;">
+                        <strong>Address:</strong><br>
+                        123, Beach Road, Colombo, Sri Lanka
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="text-center p-3 footer-text" style="background-color: rgba(0, 0, 0, 0.2); color: #fff;">
+        © 2025 Copyright:
+        <a class="text-light" href="https://www.srilanka.travel" style="text-decoration: none;">Sri Lanka Tourism</a>
+    </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traveling Life | Sri Lanka</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <style>
+        /* Banner Image Styles */
+        .banner-img {
+            height: 300px !important;
+            object-fit: cover;
+        }
+        
+        @media (min-width: 576px) {
+            .banner-img {
+                height: 400px !important;
+            }
+        }
+        
+        @media (min-width: 768px) {
+            .banner-img {
+                height: 500px !important;
+            }
+        }
+        
+        @media (min-width: 992px) {
+            .banner-img {
+                height: 600px !important;
+            }
+        }
+        
+        /* Carousel Caption Improvements */
+        .carousel-caption h5,
+        .carousel-caption p {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+            background: rgba(0,0,0,0.3);
+            padding: 10px;
+            border-radius: 5px;
+        }
+        
+        @media (max-width: 576px) {
+            .carousel-caption h5 {
+                font-size: 1rem;
+            }
+            .carousel-caption p {
+                font-size: 0.8rem;
+            }
+        }
+        
+        /* Card Image Consistency */
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        /* Detail Cards Image */
+        .detail-card-img {
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        @media (max-width: 768px) {
+            .detail-card-img {
+                height: 200px;
+            }
+        }
+        
+        /* Navigation improvements */
+        .navbar-toggler:focus {
+            box-shadow: none;
+        }
+        
+        @media (max-width: 768px) {
+            .about-img {
+                margin-bottom: 2rem;
+            }
+        }
+        
+        /* Footer text adjustments */
+        @media (max-width: 576px) {
+            .footer-text {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg bg-primary sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-light" href="index.html">Traveling Life</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold text-light" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold text-light" href="index.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold text-light" href="index.html">Info</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold text-light" href="index.html">Contacts</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold text-light" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="card-location.html">Traveling Location</a></li>
+                            <li><a class="dropdown-item" href="lanka-culture.html">Sri Lankan Culture</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="booking-service.html">Booking Services</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                    <button class="btn btn-outline-light" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!-- Navigation end -->
+
+    <!-- Banner start -->
+    <div id="carouselExampleDark" class="carousel carousel-dark slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="10000">
+                <img src="./img/cluture/Sri-Lanka-Culture.webp" class="d-block w-100 banner-img" alt="Sigiriya Rock Fortress">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="fw-bold text-light">Sri Lankan Culture is one of the most diverse and unique cultures in the world</h5>
+                    <p class="fw-bold text-light">One of the most prominent features of Sri Lankan Culture is its colorful festivals..</p>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="5000">
+                <img src="./img/cluture/Seasonal-dancers-in-Sri-Lanka.webp" class="d-block w-100 banner-img" alt="Temple of Sacred Tooth Relic">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="fw-bold text-light">Hospitality is also one of the prominent characteristics of Sri Lankan Culture.</h5>
+                    <p class="fw-bold text-light">The country’s performing arts include a variety of forms, such as music, dance, and theater. Some of the most popular forms of performing art in Sri Lanka include the traditional Kandyan dance, the folk music of the hill country, and the Sinhala and Tamil cinema. </p>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="5000">
+                <img src="./img/cluture/Polonnaruwa-Ancient-City-Sri-Lanka-Economy-Tours.png.webp" class="d-block w-100 banner-img" alt="Ravana Falls">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="fw-bold text-light">The performing arts in Sri Lankan Culture are also a vibrant and diverse tradition.</h5>
+                    <p class="fw-bold text-light">Arts in Sri Lankan Culture.</p>
+                </div>
+            </div>Sri Lankans are known for their warm hospitality, and they are always happy to welcome visitors to their country. 
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <!--Banner end-->
+
+   <!--left section start-->
+    <section class="py-3 py-md-5">
+        <div class="container">
+            <div class="row gy-4 align-items-lg-center">
+                <div class="col-12 col-lg-6 col-xl-5">
+                    <img class="img-fluid about-img" loading="lazy" src="./img/cluture/1.jpg" alt="About Traveling Life">
+                </div>
+                <div class="col-12 col-lg-6 col-xl-7">
+                    <div class="row justify-content-xl-center">
+                        <div class="col-12 col-xl-11">
+                            <h2 class="mb-3">Indigenous medicine ( ayuruvedic )</h2>
+                            <p class="lead fs-4 text-secondary mb-3">Indigenous medicine is also a huge part of the culture which even has said to be able to cure terminal diseases such as cancer. These days in Sri Lanka a lot of ayuruvedic spas and clinics are open for tourists who visit the country , which is also considered as one of the major tourist ( recreational ) attractions.</p>
+                            <p class="mb-5">Ayurvedic tourism is a growing trend, and Sri Lanka is one of the most popular destinations for Ayurvedic tourism. Visitors to Sri Lanka can experience a variety of Ayurvedic treatments, including massages, yoga, and herbal baths. They can also learn about the principles of Ayurveda and how it can be used to promote health and well-being.</p>
+                            <div class="row gy-4 gy-md-0">
+            
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--left section end-->
+     
+    <!--right section start-->
+     <section class="py-3 py-md-5">
+        <div class="container">
+            <div class="row gy-4 align-items-lg-center">
+                <div class="col-12 col-lg-6 col-xl-5 order-2 order-lg-2">
+                    <img class="img-fluid about-img" loading="lazy" src="./img/cluture/2.webp" alt="About Traveling Life">
+                </div>
+                <div class="col-12 col-lg-6 col-xl-7 order-1 order-lg-1">
+                    <div class="row justify-content-xl-center">
+                        <div class="col-12 col-xl-11">
+                            <h2 class="mb-3">Sri Lankan Cuisine</h2>
+                            <p class="lead fs-4 text-secondary mb-3">The most vital part ( for all the food –lovers ) that dominates our culture is our mouth-watering , exotic food. The recipes might have abit of Indian influence upon it but still it is very unique in its own way. Most of vegetable and fruits dat are used for cooking are sometimes only found in Sri Lanka. Sri Lankan food culminates a variety of spices which integrates the exotic taste of the food. Besides the fact that the food is delicious it is widely believed that the food is made in such a way that provides for a very heathly life style.</p>
+                            <p class="mb-5">One of the most important aspects of Sri Lankan Culture is its cuisine. Sri Lankan cuisine is one of the most diverse and delicious cuisines in the world. It is a fusion of Indian, Chinese, and European influences, and it features a wide variety of flavors and ingredients.
+
+                             The most popular Sri Lankan dishes include rice and curry, kottu roti, and string hoppers. Rice and curry is a staple food in Sri Lanka, and it consists of rice served with a variety of curries. Kottu roti is a stir-fried dish that is made with roti, vegetables, and meat or fish. String hoppers are a type of noodle that is made from rice flour.
+
+                              Sri Lankan cuisine is also known for its use of spices. The most common spices used in Sri Lankan cuisine include chili peppers, curry leaves, turmeric, and cinnamon. These spices give Sri Lankan food its unique flavor and aroma.</p>
+                            <div class="row gy-4 gy-md-0">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--right section end-->
+    
+     <!--left section start-->
+    <section class="py-3 py-md-5">
+        <div class="container">
+            <div class="row gy-4 align-items-lg-center">
+                <div class="col-12 col-lg-6 col-xl-5">
+                    <img class="img-fluid about-img" loading="lazy" src="./img/cluture/3.webp" alt="About Traveling Life">
+                </div>
+                <div class="col-12 col-lg-6 col-xl-7">
+                    <div class="row justify-content-xl-center">
+                        <div class="col-12 col-xl-11">
+                            <h2 class="mb-3">Visual Arts</h2>
+                            <p class="lead fs-4 text-secondary mb-3">Art, music, drama, and architecture are all important aspects of Sri Lankan Culture. Art has played an integral part in the history of Sri Lanka, providing a figurative gold mine for archaeologists and anthropologists. Art speaks volumes about the Sri Lankan way of life, from castles to frescoes. Art chronicles the country’s history and culture, leaving people filled with wonder, reverence, and respect.</p>
+                            <p class="mb-5">The visual arts in Sri Lankan Culture are a rich and diverse tradition. The country’s art has been influenced by a variety of cultures, including Indian, Chinese, and European. Some of the most famous examples of Sri Lankan art include the Sigiriya frescoes, the Polonnaruwa sculptures, and the Kandyan dance.</p>
+                            <div class="row gy-4 gy-md-0">
+                               
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+     <!--left section end-->
+     
+    <!--right section start-->
+     <section class="py-3 py-md-5">
+        <div class="container">
+            <div class="row gy-4 align-items-lg-center">
+                <div class="col-12 col-lg-6 col-xl-5 order-2 order-lg-2">
+                    <img class="img-fluid about-img" loading="lazy" src="./img/cluture/4.webp" alt="About Traveling Life">
+                </div>
+                <div class="col-12 col-lg-6 col-xl-7 order-1 order-lg-1">
+                    <div class="row justify-content-xl-center">
+                        <div class="col-12 col-xl-11">
+                            <h2 class="mb-3">Architecture</h2>
+                            <p class="lead fs-4 text-secondary mb-3">The architecture in Sri Lankan Culture is a blend of Indian, European, and Sinhalese influences. Some of the most impressive examples of Sri Lankan architecture include the ancient city of Anuradhapura, the rock fortress of Sigiriya, and the colonial city of Galle.</p>
+                            <p class="mb-5">There are two styles of martial arts native to Sri Lanka, these are Cheena di and Angampora. Chenna Di is more popular of the two whereas Angampora shows a decline in students each year due to the fact of the length of time to master the art.</p>
+                            <div class="row gy-4 gy-md-0">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+     <!--right section end-->
+    
+     <!--left section start-->
+    <section class="py-3 py-md-5">
+        <div class="container">
+            <div class="row gy-4 align-items-lg-center">
+                <div class="col-12 col-lg-6 col-xl-5">
+                    <img class="img-fluid about-img" loading="lazy" src="./img/cluture/5.jpg" alt="About Traveling Life">
+                </div>
+                <div class="col-12 col-lg-6 col-xl-7">
+                    <div class="row justify-content-xl-center">
+                        <div class="col-12 col-xl-11">
+                            <h2 class="mb-3">Tea in Sri Lankan Culture</h2>
+                            <p class="lead fs-4 text-secondary mb-3">Tea is an integral part of Sri Lankan Culture. It is one of the biggest and best tea producers in the world, and tea is often offered to guests as a sign of hospitality. In fact, it is said that the British Royal Family drinks Ceylon Tea (Sri Lankan Tea).</p>
+                            <p class="mb-5">Tea is believed to have been introduced to Sri Lanka by the Portuguese in the 16th century. However, it was not until the 19th century that tea production really took off in Sri Lanka. The British, who ruled Sri Lanka at the time, saw the potential of the tea industry and invested heavily in it.
+
+Today, Sri Lanka is one of the world’s leading tea producers. The country produces a variety of teas, including black tea, green tea, and white tea. Sri Lankan tea is known for its high quality and its unique flavor.</p>
+                            <div class="row gy-4 gy-md-0">
+                               
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--left section end-->
+     
+    <!--right section start-->
+     <section class="py-3 py-md-5">
+        <div class="container">
+            <div class="row gy-4 align-items-lg-center">
+                <div class="col-12 col-lg-6 col-xl-5 order-2 order-lg-2">
+                    <img class="img-fluid about-img" loading="lazy" src="./img/cluture/6.webp" alt="About Traveling Life">
+                </div>
+                <div class="col-12 col-lg-6 col-xl-7 order-1 order-lg-1">
+                    <div class="row justify-content-xl-center">
+                        <div class="col-12 col-xl-11">
+                            <h2 class="mb-3">Education in Sri Lanka Culture</h2>
+                            <p class="lead fs-4 text-secondary mb-3">Sri Lanka is one of the few countries in the world that offers free education to all citizens, from primary school to doctorate level. This commitment to education has helped to make Sri Lanka one of the most literate countries in South Asia, with a literacy rate of 97%.</p>
+                            <p class="mb-5">The Sri Lankan education system is based on the British model, and it is divided into three levels: primary, secondary, and tertiary. Primary school lasts for five years, secondary school lasts for seven years, and tertiary education can last for up to six years.</p>
+                            <div class="row gy-4 gy-md-0">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+     <!--right section end-->
+
+      <!--left section start-->
+      <section class="py-3 py-md-5">
+        <div class="container">
+            <div class="row gy-4 align-items-lg-center">
+                <div class="col-12 col-lg-6 col-xl-5">
+                    <img class="img-fluid about-img" loading="lazy" src="./img/cluture/7.webp" alt="About Traveling Life">
+                </div>
+                <div class="col-12 col-lg-6 col-xl-7">
+                    <div class="row justify-content-xl-center">
+                        <div class="col-12 col-xl-11">
+                            <h2 class="mb-3">Sports in Sri Lankan Culture</h2>
+                            <p class="lead fs-4 text-secondary mb-3">Sri Lanka is a country with a rich sporting culture. The most popular sport in Sri Lanka is cricket, followed by volleyball, rugby, aquatic sports, and motor sports.</p>
+                            <p class="mb-4"> Cricket is the most popular sport of Sri Lanka, and the national team has achieved great success in recent years. The team won the Cricket World Cup in 1996, and they have also won the ICC Champions Trophy twice.</p>
+                             <p> <strong>Volleyball: </strong> Volleyball is also a popular sport in Sri Lanka, and the national team has qualified for the FIVB Volleyball World Championship several times.</p>
+                            <div class="row gy-4 gy-md-0">
+                            <div class="row gy-4 gy-md-0">
+                               
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--left section end-->
+
+
+    <!-- Footer -->
+<!-- Footer -->
+<footer class="bg-primary" id="contact">
+    <div class="container p-4">
+        <!-- Contact Form Section -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h4 class="mb-4 text-center footer-text" style="letter-spacing: 2px; color: #fff;">Get In Touch</h4>
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-8 col-lg-6">
+                        <form class="contact-form">
+                            <div class="row">
+                                <div class="col-12 col-md-6 mb-3">
+                                    <input type="text" class="form-control" placeholder="Your Name" required 
+                                           style="border-radius: 5px; border: none; padding: 12px;">
+                                </div>
+                                <div class="col-12 col-md-6 mb-3">
+                                    <input type="email" class="form-control" placeholder="Your Email" required 
+                                           style="border-radius: 5px; border: none; padding: 12px;">
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Subject" required 
+                                       style="border-radius: 5px; border: none; padding: 12px;">
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" rows="4" placeholder="Your Message" required 
+                                          style="border-radius: 5px; border: none; padding: 12px; resize: vertical;"></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-warning px-4 py-2 footer-text" 
+                                        style="background-color: #ffcc00; border: none; border-radius: 5px; color: #333; font-weight: 500;">
+                                    Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Existing Footer Content -->
+        <div class="row">
+            <div class="col-12 col-md-6 col-lg-6 mb-4">
+                <h5 class="mb-3 footer-text" style="letter-spacing: 2px; color: #fff;">Discover Sri Lanka</h5>
+                <p class="footer-text" style="color: #fff;">
+                    Explore the beauty of Sri Lanka, from pristine beaches to ancient temples. Whether you're looking for adventure or relaxation, Sri Lanka offers something for every traveler. Join us on a journey through the island's rich culture, diverse landscapes, and warm hospitality.
+                </p>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3 mb-4">
+                <h5 class="mb-3 footer-text" style="letter-spacing: 2px; color: #fff;">Helpful Links</h5>
+                <ul class="list-unstyled mb-0">
+                    <li class="mb-1">
+                        <a href="#!" class="footer-text" style="color: #ffcc00; text-decoration: none;">FAQ</a>
+                    </li>
+                    <li class="mb-1">
+                        <a href="#!" class="footer-text" style="color: #ffcc00; text-decoration: none;">Destinations</a>
+                    </li>
+                    <li class="mb-1">
+                        <a href="#!" class="footer-text" style="color: #ffcc00; text-decoration: none;">Travel Packages</a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="footer-text" style="color: #ffcc00; text-decoration: none;">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-12 col-lg-3 mb-4">
+                <h5 class="mb-3 footer-text" style="letter-spacing: 2px; color: #fff;">Contact Information</h5>
+                <ul class="list-unstyled mb-0">
+                    <li class="mb-2">
+                        <strong class="footer-text" style="color: #fff;">Email:</strong><br>
+                        <a href="mailto:info@madviTravel.com" class="footer-text" style="color: #ffcc00; text-decoration: none;">info@madviTravel.com</a>
+                    </li>
+                    <li class="mb-2">
+                        <strong class="footer-text" style="color: #fff;">Phone:</strong><br>
+                        <a href="tel:+94112345678" class="footer-text" style="color: #ffcc00; text-decoration: none;">+94 11 234 5678</a>
+                    </li>
+                    <li class="footer-text" style="color: #fff;">
+                        <strong>Address:</strong><br>
+                        123, Beach Road, Colombo, Sri Lanka
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="text-center p-3 footer-text" style="background-color: rgba(0, 0, 0, 0.2); color: #fff;">
+        © 2025 Copyright:
+        <a class="text-light" href="https://www.srilanka.travel" style="text-decoration: none;">Sri Lanka Tourism</a>
+    </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
